@@ -25,3 +25,4 @@ Read references/MOTION_DIRECTOR.md, references/SCENE_LIBRARY.md and references/Q
 2. **Mature face:** 28-30 athletic man, neat black hair, light stubble, sharp jaw. Expressions: happy, sad, determined, tired. Buyer can ask agent: "Use mature face mode" or "Use faceless mode".
 Buyer may customise clothes colour, hair, expressions and scene, but must keep opposite-side hands, stable head and grounded feet rules.
 Example commands: "Use one-lens-character skill, faceless mode, make a discipline vs talent reel" / "Use mature face mode, sad to determined expression, gym scene".
+Wardrobe: 24 outfits in all colours (references/WARDROBE.md). Motions: 60 total including 10 dance and daily-life actions (references/MOTION_LIBRARY.md). Buyer can ask any human action; build it from base motions with opposite-side hands and grounded feet.

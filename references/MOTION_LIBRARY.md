@@ -28,3 +28,34 @@ Universal: opposite arm-leg swing, hands separated opposite sides, stable head (
 26 Point / teach - one hand points, other open.
 27 Wave / greet, 28 Shake hands, 29 Carry box, 30 Push heavy rock.
 Camera: side tracking for run, locked wide for start/scoreboard, slow push-in for emotion, top-down for notebook/hand on line.
+31 Happy dance - side steps, arms up-down on beat, smile
+32 Side step dance - left-right steps, clap
+33 Spin dance - full turn, arms out, land grounded
+34 Hand wave dance - wave both hands opposite phase
+35 Hip sway - slow sway, shoulders roll
+36 Jump dance - small jumps, arms up, soft landing
+37 Couple dance - hold partner hand, spin partner, sway
+38 Slow romantic sway - close hold, gentle dip
+39 Victory dance - fist pump, jump, arms wide
+40 Funny dance - wobbly steps, big arm swings
+41 Wake up - stretch arms, yawn (eyes/mature)
+42 Brush teeth / wash face - morning routine
+43 Eat / drink - spoon to mouth, sip cup
+44 Cook - stir pan, flip, taste
+45 Type on laptop - seated, fingers typing, headphone option
+46 Talk on phone - phone to ear, nod, walk-talk
+47 Drive car/bike - hands on wheel/handle, look road
+48 Ride bicycle - pedal legs opposite, hands on handle
+49 Swim - freestyle arms opposite, kick legs
+50 Play football - kick ball, run after it
+51 Play cricket - bat swing, bowl action
+52 Yoga / meditation - lotus sit, breathe, stretch poses
+53 Sleep - lie down, blanket, slow breathing
+54 Cry / sad sit - head down, wipe tears (eyes/mature)
+55 Laugh - head back, shoulders shake
+56 Angry - fist clench, stomp, point
+57 Think / idea - chin touch, bulb moment, point up
+58 Work / labour - carry bricks, dig, hammer, lift box
+59 Shop / pay - pick item, pay cash/card, carry bag
+60 Hug / handshake / bow - greet with respect
+Rule: buyer can ask ANY human action in plain words; agent must break it into start pose, movement, opposite-side hands, grounded feet, end pose, camera. If action is new, build it from these 60 base motions.

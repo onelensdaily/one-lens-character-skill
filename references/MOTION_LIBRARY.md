@@ -59,3 +59,6 @@ Camera: side tracking for run, locked wide for start/scoreboard, slow push-in fo
 59 Shop / pay - pick item, pay cash/card, carry bag
 60 Hug / handshake / bow - greet with respect
 Rule: buyer can ask ANY human action in plain words; agent must break it into start pose, movement, opposite-side hands, grounded feet, end pose, camera. If action is new, build it from these 60 base motions.
+61 Jump rope, 62 Stretching, 63 Boxing punch bag, 64 Karate kick, 65 Skateboard, 66 Surf, 67 Ski, 68 Climb stairs, 69 Lift heavy stone, 70 Push cart, 71 Pull rope, 72 Throw ball, 73 Catch ball, 74 Badminton smash, 75 Tennis serve, 76 Basketball shoot, 77 Weightlifting snatch, 78 Sprint start, 79 Hurdle jump, 80 Long jump
+81 Read newspaper, 82 Write diary, 83 Paint picture, 84 Play guitar, 85 Sing with mic, 86 Take selfie/photo, 87 Video call wave, 88 Pray, 89 Bow respect, 90 Salute, 91 Clap audience, 92 Cheer crowd, 93 Give gift, 94 Receive award trophy, 95 Open laptop work, 96 Present on stage point screen, 97 Teach class board, 98 Help old person walk, 99 Plant tree water, 100 Clean room sweep
+Total motions: 100.

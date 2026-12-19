@@ -6,3 +6,4 @@ Hashtags: #motivation #mindset #discipline #psychology #money #selfimprovement +
 Cover: first frame must show title + character + one clear action.
 Backgrounds: assets/background-scenes-sheet.webp (Gym, Office, Stadium, Rain, Sunrise, Room, Library, Street, Beach, Forest, Cafe, Rooftop).
 Expressions: assets/expressions-sheet.webp (Happy, Sad, Angry, Tired, Determined, Surprised, Calm, Proud - mature + faceless-eyes).
+More titles (total 18): Small habits big life / Focus beats talent / Save first spend later / Love is patience / Face your fear / Success loves discipline / Your time will come / Work in silence / Dream big start small / Patience pays / Be kind always / Never give up. Sheet 2: assets/title-thumbnail-templates-2.webp.
